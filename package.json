@@ -1,0 +1,11 @@
+{
+  "name": "hola-mundo-app",
+  "version": "1.0.0",
+  "description": "Aplicación web Hola Mundo para práctica de CD",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
